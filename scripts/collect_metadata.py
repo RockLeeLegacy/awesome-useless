@@ -6,7 +6,10 @@ import os
 import urllib.request
 import urllib.error
 from pathlib import Path
-from research import ROOT, validate
+if __package__:
+    from .research import ROOT, validate
+else:
+    from research import ROOT, validate
 
 def collect(repo):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "awesome-useless", "X-GitHub-Api-Version": "2022-11-28"}
