@@ -36,6 +36,24 @@ Generated from projects.json. Candidate entries are not final rankings.
 | [Flames-ui/GetUselessNow](https://github.com/Flames-ui/GetUselessNow) | Useless Websites | Collection of deliberately pointless interactive experiences | Pending | Generate a pointless interaction |
 | [vitalline/Chess](https://github.com/vitalline/Chess) | Games Nobody Asked For | Collection of absurd chess variants | Pending | Describe an unusual chess rule |
 | [cbrgm/clickbaiter](https://github.com/cbrgm/clickbaiter) | Command Line Tools | Generates clickbait technology headlines | Pending | Generate fictional clickbait |
+| [panicsteve/cloud-to-butt](https://github.com/panicsteve/cloud-to-butt) | Browser Extensions | Replaces the phrase the cloud with my butt | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [ericwbailey/millennials-to-snake-people](https://github.com/ericwbailey/millennials-to-snake-people) | Browser Extensions | Satirical substitutions for references to millennials | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [martenbjork/github-xp](https://github.com/martenbjork/github-xp) | Browser Extensions | Windows XP styling for GitHub; removed from Chrome Store | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [needless-org/needless](https://github.com/needless-org/needless) | Useless Libraries | Library of deliberately pointless functions | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [svenstaro/memefs](https://github.com/svenstaro/memefs) | Overengineered Solutions | Exposes online memes as a FUSE filesystem | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [sondr3/git-anger-management](https://github.com/sondr3/git-anger-management) | Command Line Tools | Analyzes how naughty Git projects are | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [Pournami-Prakash/Coffee-Roast](https://github.com/Pournami-Prakash/Coffee-Roast) | Artificial Unintelligence | Neural networks judge coffee photos and return memes | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [longcatWTF/longcatwtf](https://github.com/longcatWTF/longcatwtf) | Useless Websites | Longcat-themed joke website | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [madrobby/vapor.js](https://github.com/madrobby/vapor.js) | Absolutely Nothing | JavaScript framework containing zero lines of code | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [theonion/fartscroll.js](https://github.com/theonion/fartscroll.js) | Useless Libraries | Plays fart sounds while scrolling | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [Tylersuard/yell_at_the_clouds_MCP_server](https://github.com/Tylersuard/yell_at_the_clouds_MCP_server) | Pointless APIs | Yelling at clouds as a service via MCP | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [sameerkumar18/corporate-bs-generator-api](https://github.com/sameerkumar18/corporate-bs-generator-api) | Pointless APIs | Generates random corporate buzzword phrases | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [cobyism/Filefile](https://github.com/cobyism/Filefile) | Absolutely Nothing | Lists root directory files whose names end in file | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [blakek/cannot-even](https://github.com/blakek/cannot-even) | Useless Libraries | Throws an error for even numbers | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [donavon/undefined-is-a-function](https://github.com/donavon/undefined-is-a-function) | Useless Libraries | Makes undefined callable as a JavaScript joke | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [philipl/pifs](https://github.com/philipl/pifs) | Overengineered Solutions | Filesystem concept encoding data as positions in pi | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [kurehajime/pong-command](https://github.com/kurehajime/pong-command) | Games Nobody Asked For | Pong game presented as a command-line pun | Pending | Original isolated demonstration of documented concept; eligibility pending |
+| [theonion/comcastifyjs](https://github.com/theonion/comcastifyjs) | Useless Libraries | Intentionally slows image loading on webpages | Pending | Original isolated demonstration of documented concept; eligibility pending |
 
 The first five repositories were public and not archived when checked. This does not establish active maintenance. Stars, forks, languages, dependency manifests, license texts, recent maintenance, reuse eligibility and editorial scores remain pending. No upstream code has been executed or copied.
 
@@ -47,7 +65,9 @@ Metadata imported from successful GitHub Actions run 49851496031, artifact 17024
 
 Discovery batch: 16 additional upstream READMEs inspected on 2026-12-16. Metadata, license text, eligibility and implementation checks pending. No upstream code executed.
 
+18 additional upstream READMEs inspected on 2026-12-16. Browser extensions may be obsolete; Millennials to Snake People is explicitly unmaintained and GitHub XP was removed from the Chrome Store. All new entries require full audit.
+
 ## Progress
 
-- Documented candidates: 32/50.
+- Documented candidates: 50/50.
 - Fully verified entries: 0/50.
