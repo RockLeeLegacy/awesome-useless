@@ -1,6 +1,6 @@
 # Research ledger
 
-Observation date: 2026-12-16. Repository existence and README behavior checked through GitHub. This is a candidate ledger, not the final ranking.
+Generated from projects.json. Candidate entries are not final rankings.
 
 | Repository | Category | Documented behavior | License evidence | Integration idea |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,5 @@ Third batch: five upstream READMEs checked on 2026-12-16. Three unsuccessful loo
 
 ## Progress
 
-- Candidates with verified existence and documented behavior: 14/50.
+- Documented candidates: 14/50.
 - Fully verified entries: 0/50.
-- Final ranking: not started.
