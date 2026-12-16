@@ -15,12 +15,20 @@ Observation date: 2026-12-16. Repository existence and README behavior checked t
 | [klange/nyancat](https://github.com/klange/nyancat) | Command Line Tools | Terminal Nyan Cat animation | Pending; media rights separate | Animation concept |
 | [piuccio/cowsay](https://github.com/piuccio/cowsay) | Useless Libraries | JavaScript talking ASCII cow, based on Tony Monroe's original | Pending | ASCII report renderer |
 
+| [lhartikk/ArnoldC](https://github.com/lhartikk/ArnoldC) | Programming Languages | Action-film dialogue as programming syntax | GitHub declares Apache-2.0; text review pending | Compile a pointless program |
+| [samshadwell/TrumpScript](https://github.com/samshadwell/TrumpScript) | Programming Languages | Satirical programming language | GitHub declares MIT; text review pending | Historical candidate only; archived and discontinued |
+| [emojicode/emojicode](https://github.com/emojicode/emojicode) | Programming Languages | Emoji-based general-purpose language | Pending | Emoji no-op program; assess eligibility |
+| [RockstarLang/rockstar](https://github.com/RockstarLang/rockstar) | Programming Languages | Code with rock-lyric-inspired syntax | Pending | Execute an original pointless program |
+| [dogescript/dogescript](https://github.com/dogescript/dogescript) | Programming Languages | Meme-inspired language compiling to JavaScript | Pending | Meme-style no-op program |
+
 The first five repositories were public and not archived when checked. This does not establish active maintenance. Stars, forks, languages, dependency manifests, license texts, recent maintenance, reuse eligibility and editorial scores remain pending. No upstream code has been executed or copied.
 
 Second batch: four upstream READMEs checked on 2026-12-16. Repository metadata and full verification pending. Four other attempted README lookups failed and are excluded from the count.
 
+Third batch: five upstream READMEs checked on 2026-12-16. Three unsuccessful lookups excluded. TrumpScript is archived and explicitly discontinued; inclusion in final selection is uncertain. ArnoldC and TrumpScript license labels were observed on indexed GitHub pages, not independently checked against license texts. General-purpose esolangs require editorial eligibility review.
+
 ## Progress
 
-- Candidates with verified existence and documented behavior: 9/50.
+- Candidates with verified existence and documented behavior: 14/50.
 - Fully verified entries: 0/50.
 - Final ranking: not started.
