@@ -20,6 +20,22 @@ Generated from projects.json. Candidate entries are not final rankings.
 | [dogescript/dogescript](https://github.com/dogescript/dogescript) | Programming Languages | Meme-inspired language compiling to JavaScript | GitHub API declares MIT; license text review pending | Meme-style no-op program |
 | [p-e-w/ternimal](https://github.com/p-e-w/ternimal) | Command Line Tools | Animated Unicode lifeform in the terminal | Pending | Simulated lifeform output |
 | [tholman/elevator.js](https://github.com/tholman/elevator.js) | Overengineered Solutions | Back-to-top scrolling with elevator music | Pending | Pointlessly elaborate navigation demo |
+| [lklynet/hypermind](https://github.com/lklynet/hypermind) | Overengineered Solutions | Decentralized counter for instances of its own container and ephemeral chat | Pending | Count pointless deployments |
+| [thenithinbalaji/YES-or-NO](https://github.com/thenithinbalaji/YES-or-NO) | Useless Websites | Endless binary questions | Pending | Generate a pointless questionnaire |
+| [StoneT2000/Cut-Bread](https://github.com/StoneT2000/Cut-Bread) | Games Nobody Asked For | Virtual bread slicing with feedback on slice equality | Pending | Score imaginary bread slices |
+| [turazashvili/brewops](https://github.com/turazashvili/brewops) | Pointless APIs | Coffee-pot protocol server with telemetry and incident detection | Pending | Simulate teapot infrastructure |
+| [aurelitec/leavepage](https://github.com/aurelitec/leavepage) | Useless Websites | Reacts when a visitor leaves the page | Pending | Generate a departure reaction |
+| [runekernal/faas](https://github.com/runekernal/faas) | Artificial Unintelligence | Detects objects and generates apologies or complaints on their behalf | Pending | Generate object complaints |
+| [mrmalayali555/Enne-Kolland-Irikkan-patto](https://github.com/mrmalayali555/Enne-Kolland-Irikkan-patto) | Artificial Unintelligence | Simulates bureaucratic life histories for ordinary objects | Pending | Generate an object biography |
+| [joellijo32/WhyChewThis---Useless-Projects-2.0](https://github.com/joellijo32/WhyChewThis---Useless-Projects-2.0) | Useless Websites | Satirical calorie estimates for inedible objects | Pending | Fictional non-food estimates with safety disclaimer |
+| [cbondurant/sudont](https://github.com/cbondurant/sudont) | Absolutely Nothing | Requests elevated permissions but does not execute the requested command | Pending | Safe unprivileged no-op only |
+| [MatheusAvellar/brainfuck-game-engine](https://github.com/MatheusAvellar/brainfuck-game-engine) | Overengineered Solutions | Work-in-progress game engine targeting Brainfuck | Pending | Demonstrate an absurd game engine concept |
+| [cute-catgirl/catbox](https://github.com/cute-catgirl/catbox) | Useless Websites | Opening a virtual box reveals a cat | Pending | Return a fictional cat |
+| [tomdionysus/foaas](https://github.com/tomdionysus/foaas) | Pointless APIs | REST service for dismissive messages | Pending | Generate non-targeted humorous messages |
+| [wh-iterabb-it/meowfacts](https://github.com/wh-iterabb-it/meowfacts) | Pointless APIs | Returns random cat facts | Pending | Return a cat fact |
+| [Flames-ui/GetUselessNow](https://github.com/Flames-ui/GetUselessNow) | Useless Websites | Collection of deliberately pointless interactive experiences | Pending | Generate a pointless interaction |
+| [vitalline/Chess](https://github.com/vitalline/Chess) | Games Nobody Asked For | Collection of absurd chess variants | Pending | Describe an unusual chess rule |
+| [cbrgm/clickbaiter](https://github.com/cbrgm/clickbaiter) | Command Line Tools | Generates clickbait technology headlines | Pending | Generate fictional clickbait |
 
 The first five repositories were public and not archived when checked. This does not establish active maintenance. Stars, forks, languages, dependency manifests, license texts, recent maintenance, reuse eligibility and editorial scores remain pending. No upstream code has been executed or copied.
 
@@ -29,7 +45,9 @@ Third batch: five upstream READMEs checked on 2026-12-16. Three unsuccessful loo
 
 Metadata imported from successful GitHub Actions run 49851496031, artifact 17024536841, observed 2026-12-16 UTC; all 14 original repositories returned records without errors. Two additional README-checked candidates added; metadata pending. Duplicate Nyancat implementation excluded.
 
+Discovery batch: 16 additional upstream READMEs inspected on 2026-12-16. Metadata, license text, eligibility and implementation checks pending. No upstream code executed.
+
 ## Progress
 
-- Documented candidates: 16/50.
+- Documented candidates: 32/50.
 - Fully verified entries: 0/50.
