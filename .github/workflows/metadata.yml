@@ -1,6 +1,12 @@
 name: Collect repository metadata
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/projects.json'
+      - 'scripts/collect_metadata.py'
+      - '.github/workflows/metadata.yml'
 permissions:
   contents: read
 jobs:
