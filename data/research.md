@@ -4,9 +4,9 @@ Generated from projects.json. Candidate entries are not final rankings.
 
 | Repository | Category | Documented behavior | License evidence | Integration idea |
 | --- | --- | --- | --- | --- |
-| [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | Absolutely Nothing | Empty software examples | Pending | Original no-op tools inspired by the concept |
-| [jezen/is-thirteen](https://github.com/jezen/is-thirteen) | Useless Libraries | npm package testing equality to 13 | Pending | Expose a numeric predicate |
-| [svenstaro/genact](https://github.com/svenstaro/genact) | Command Line Tools | Simulated computer activity | README declares MIT; license file review pending | Generate simulated activity reports |
+| [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | Absolutely Nothing | Empty software examples | Upstream LICENSE inspected: Apache-2.0 (blob d645695673349e3947e8e5ae42332d0ac3164cd7) | Original no-op tools inspired by the concept |
+| [jezen/is-thirteen](https://github.com/jezen/is-thirteen) | Useless Libraries | npm package testing equality to 13 | LICENSE path returned 404; alternate paths and package metadata pending | Expose a numeric predicate |
+| [svenstaro/genact](https://github.com/svenstaro/genact) | Command Line Tools | Simulated computer activity | Upstream LICENSE inspected: MIT (blob f19bf783bac9af7acb6337ea878ef60a6f4d4b6f) | Generate simulated activity reports |
 | [mtoyoda/sl](https://github.com/mtoyoda/sl) | Command Line Tools | Steam locomotive animation for a mistyped ls command | Pending | Return a terminal animation artifact |
 | [keroserene/rickrollrc](https://github.com/keroserene/rickrollrc) | Command Line Tools | Terminal rickroll animation and optional audio | Pending; media rights require separate review | Text-only prank concept; no bundled copyrighted audio |
 | [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) | Overengineered Solutions | Enterprise architecture applied to FizzBuzz | Pending | Overengineered arithmetic service |
