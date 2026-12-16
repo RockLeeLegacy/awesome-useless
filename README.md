@@ -28,10 +28,38 @@ Curate 50 deliberately pointless, absurd or overengineered open-source projects.
 
 ## Research queue
 
-These candidates are provisional, not verified ranking entries.
+The collection is under active research. These are documented candidates, not final rankings. See the [research ledger](data/research.md) and [structured database](data/projects.json).
 
-- [nocode](https://github.com/kelseyhightower/nocode) — Software without code.
-- [is-thirteen](https://github.com/jezen/is-thirteen) — A library dedicated to checking whether something is thirteen.
+### Absolutely Nothing
+
+- [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) — Empty software examples.
+
+### Useless Libraries
+
+- [jezen/is-thirteen](https://github.com/jezen/is-thirteen) — npm package testing equality to 13.
+- [piuccio/cowsay](https://github.com/piuccio/cowsay) — JavaScript talking ASCII cow, based on Tony Monroe's original.
+
+### Command Line Tools
+
+- [svenstaro/genact](https://github.com/svenstaro/genact) — Simulated computer activity.
+- [mtoyoda/sl](https://github.com/mtoyoda/sl) — Steam locomotive animation for a mistyped ls command.
+- [keroserene/rickrollrc](https://github.com/keroserene/rickrollrc) — Terminal rickroll animation and optional audio.
+- [klange/nyancat](https://github.com/klange/nyancat) — Terminal Nyan Cat animation.
+- [p-e-w/ternimal](https://github.com/p-e-w/ternimal) — Animated Unicode lifeform in the terminal.
+
+### Overengineered Solutions
+
+- [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) — Enterprise architecture applied to FizzBuzz.
+- [mame/quine-relay](https://github.com/mame/quine-relay) — Self-reproducing program through 128 languages.
+- [tholman/elevator.js](https://github.com/tholman/elevator.js) — Back-to-top scrolling with elevator music.
+
+### Programming Languages
+
+- [lhartikk/ArnoldC](https://github.com/lhartikk/ArnoldC) — Action-film dialogue as programming syntax.
+- [samshadwell/TrumpScript](https://github.com/samshadwell/TrumpScript) — Satirical programming language.
+- [emojicode/emojicode](https://github.com/emojicode/emojicode) — Emoji-based general-purpose language.
+- [RockstarLang/rockstar](https://github.com/RockstarLang/rockstar) — Code with rock-lyric-inspired syntax.
+- [dogescript/dogescript](https://github.com/dogescript/dogescript) — Meme-inspired language compiling to JavaScript.
 
 ## Roadmap
 
