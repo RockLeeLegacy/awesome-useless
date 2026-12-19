@@ -17,6 +17,7 @@ class ResearchTests(unittest.TestCase):
 
     def test_incomplete_verified(self):
         self.data["projects"][0]["status"] = "verified"
+        self.data["projects"][0]["scores"] = None
         with self.assertRaises(ValueError):
             validate(self.data)
 

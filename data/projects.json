@@ -8,19 +8,30 @@
       "author": "kelseyhightower",
       "category": "Absolutely Nothing",
       "behavior": "Empty software examples",
-      "license_evidence": "Upstream LICENSE inspected: Apache-2.0 (blob d645695673349e3947e8e5ae42332d0ac3164cd7)",
-      "integration_idea": "Original no-op tools inspired by the concept",
+      "license_evidence": "[Apache-2.0 license](https://github.com/kelseyhightower/nocode/blob/6c073b08f7987018cbb2cb9a5747c84913b3608e/LICENSE) · [empty base image](https://github.com/kelseyhightower/nocode/blob/6c073b08f7987018cbb2cb9a5747c84913b3608e/Dockerfile)",
+      "integration_idea": "do_nothing returns a zero-work receipt",
       "observed_on": "2026-12-16",
-      "status": "candidate",
+      "status": "verified",
       "stars": 66272,
       "forks": 4825,
       "language": "Dockerfile",
       "license": "Apache-2.0",
-      "dependencies": null,
+      "dependencies": {
+        "runtime": {},
+        "development": {},
+        "note": "Dockerfile contains only FROM scratch."
+      },
       "maintenance": "Not archived; last push 2024-08-07; not disabled; observed 2026-12-16",
-      "reuse_eligibility": null,
-      "skills_idea": null,
-      "scores": null
+      "reuse_eligibility": "Concept only. Independent implementation, no upstream material.",
+      "skills_idea": "Report zero work without claiming any real action",
+      "scores": {
+        "uselessness": 10,
+        "creativity": 9,
+        "absurdity": 10,
+        "overengineering": 1,
+        "popularity": 10,
+        "mcp_potential": 9
+      }
     },
     {
       "repository": "jezen/is-thirteen",
@@ -923,10 +934,10 @@
       "author": "blakek",
       "category": "Useless Libraries",
       "behavior": "Throws an error for even numbers",
-      "license_evidence": "GitHub API declares MIT; license text review pending; package manifest declares MIT",
-      "integration_idea": "Original isolated demonstration of documented concept; eligibility pending",
+      "license_evidence": "[MIT license](https://github.com/blakek/cannot-even/blob/01ce86f3b559f88305faa143a918e51b415b6bf0/LICENSE) · [parity check](https://github.com/blakek/cannot-even/blob/01ce86f3b559f88305faa143a918e51b415b6bf0/index.js)",
+      "integration_idea": "even_review returns a fictional rejection on even input",
       "observed_on": "2026-12-16",
-      "status": "candidate",
+      "status": "verified",
       "stars": 12,
       "forks": 0,
       "language": "JavaScript",
@@ -940,9 +951,16 @@
         }
       },
       "maintenance": "Not archived; last push 2020-01-10; not disabled; observed 2026-12-16",
-      "reuse_eligibility": null,
-      "skills_idea": null,
-      "scores": null
+      "reuse_eligibility": "Concept only. Independent implementation, no upstream material.",
+      "skills_idea": "Explain why a number failed committee review",
+      "scores": {
+        "uselessness": 10,
+        "creativity": 7,
+        "absurdity": 8,
+        "overengineering": 3,
+        "popularity": 3,
+        "mcp_potential": 9
+      }
     },
     {
       "repository": "donavon/undefined-is-a-function",

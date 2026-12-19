@@ -4,7 +4,7 @@ Generated from projects.json. Candidate entries are not final rankings.
 
 | Repository | Category | Documented behavior | License evidence | Integration idea |
 | --- | --- | --- | --- | --- |
-| [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | Absolutely Nothing | Empty software examples | Upstream LICENSE inspected: Apache-2.0 (blob d645695673349e3947e8e5ae42332d0ac3164cd7) | Original no-op tools inspired by the concept |
+| [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | Absolutely Nothing | Empty software examples | [Apache-2.0 license](https://github.com/kelseyhightower/nocode/blob/6c073b08f7987018cbb2cb9a5747c84913b3608e/LICENSE) · [empty base image](https://github.com/kelseyhightower/nocode/blob/6c073b08f7987018cbb2cb9a5747c84913b3608e/Dockerfile) | do_nothing returns a zero-work receipt |
 | [jezen/is-thirteen](https://github.com/jezen/is-thirteen) | Useless Libraries | npm package testing equality to 13 | package.json declares WTFPL; license text pending (blob 7f85c637ef816cc352c790c105d3fd51a9e57239) | Expose a numeric predicate |
 | [svenstaro/genact](https://github.com/svenstaro/genact) | Command Line Tools | Simulated computer activity | Upstream LICENSE inspected: MIT (blob f19bf783bac9af7acb6337ea878ef60a6f4d4b6f) | Generate simulated activity reports |
 | [mtoyoda/sl](https://github.com/mtoyoda/sl) | Command Line Tools | Steam locomotive animation for a mistyped ls command | LICENSE inspected; copyright notice required (blob 19b1c72c51f99349cbd93eb9e495c734a21ce2b8) | Return a terminal animation artifact |
@@ -49,7 +49,7 @@ Generated from projects.json. Candidate entries are not final rankings.
 | [Tylersuard/yell_at_the_clouds_MCP_server](https://github.com/Tylersuard/yell_at_the_clouds_MCP_server) | Pointless APIs | Yelling at clouds as a service via MCP | Pending; API license not detected | Original isolated demonstration of documented concept; eligibility pending |
 | [sameerkumar18/corporate-bs-generator-api](https://github.com/sameerkumar18/corporate-bs-generator-api) | Pointless APIs | Generates random corporate buzzword phrases | GitHub API declares BSD-3-Clause; license text review pending | Original isolated demonstration of documented concept; eligibility pending |
 | [cobyism/Filefile](https://github.com/cobyism/Filefile) | Absolutely Nothing | Lists root directory files whose names end in file | Pending; API license not detected | Original isolated demonstration of documented concept; eligibility pending |
-| [blakek/cannot-even](https://github.com/blakek/cannot-even) | Useless Libraries | Throws an error for even numbers | GitHub API declares MIT; license text review pending; package manifest declares MIT | Original isolated demonstration of documented concept; eligibility pending |
+| [blakek/cannot-even](https://github.com/blakek/cannot-even) | Useless Libraries | Throws an error for even numbers | [MIT license](https://github.com/blakek/cannot-even/blob/01ce86f3b559f88305faa143a918e51b415b6bf0/LICENSE) · [parity check](https://github.com/blakek/cannot-even/blob/01ce86f3b559f88305faa143a918e51b415b6bf0/index.js) | even_review returns a fictional rejection on even input |
 | [donavon/undefined-is-a-function](https://github.com/donavon/undefined-is-a-function) | Useless Libraries | Makes undefined callable as a JavaScript joke | GitHub API declares MIT; license text review pending | Original isolated demonstration of documented concept; eligibility pending |
 | [philipl/pifs](https://github.com/philipl/pifs) | Overengineered Solutions | Filesystem concept encoding data as positions in pi | GitHub API declares GPL-3.0; license text review pending | Original isolated demonstration of documented concept; eligibility pending |
 | [kurehajime/pong-command](https://github.com/kurehajime/pong-command) | Games Nobody Asked For | Pong game presented as a command-line pun | GitHub API declares MIT; license text review pending | Original isolated demonstration of documented concept; eligibility pending |
@@ -72,4 +72,4 @@ All 50 metadata records imported from run 49852338784 artifact 17024792588; zero
 ## Progress
 
 - Documented candidates: 50/50.
-- Fully verified entries: 0/50.
+- Fully verified entries: 2/50.
