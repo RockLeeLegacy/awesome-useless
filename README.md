@@ -1,34 +1,61 @@
 # Awesome Useless
 
-> A curated list of useless tools for problems nobody has.
+**A field guide to software solving problems nobody has.**
 
-**Making nothing possible.**
+[Try the demo](#the-committee-of-thirteen) · [Browse 50 projects](#the-collection) · [Connect an agent](#use-with-an-agent) · [Help review a project](CONTRIBUTING.md)
 
-Useless functionality. Serious engineering.
+A steam train runs through your terminal when you mistype a command. A distributed network counts its own members. Somewhere, a library refuses to even.
 
-![Problems solved: 0](https://img.shields.io/badge/problems%20solved-0-lightgrey)
-![Productivity improvement: 0%](https://img.shields.io/badge/productivity%20improvement-0%25-lightgrey)
+| If you have… | Take a look at… |
+| --- | --- |
+| 10 seconds | [sl](https://github.com/mtoyoda/sl) turns a typo into a train ride. |
+| A spare afternoon | [Quine Relay](https://github.com/mame/quine-relay) takes the scenic route through 128 languages to print itself. |
+| A distributed systems budget | [Hypermind](https://github.com/lklynet/hypermind) knows how many copies of Hypermind are running. |
 
-## Mission
+## The Committee of Thirteen
 
-Curate 50 deliberately pointless, absurd or overengineered open-source projects. Then combine the three most useless into a working engine, expose it through MCP, and teach AI agents to accomplish absolutely nothing through Agent Skills.
+Three departments must approve an integer before absolutely nothing happens. Run the preview with Python 3.10+ and Git. No packages, API keys or network access needed after cloning.
 
-## Contents
+```sh
+git clone https://github.com/RockLeeLegacy/awesome-useless.git
+cd awesome-useless
+python3 useless.py ceremony 13
+```
 
-- Command Line Tools
-- Useless Websites
-- Pointless APIs
-- Programming Languages
-- Browser Extensions
-- Overengineered Solutions
-- Useless Libraries
-- Artificial Unintelligence
-- Games Nobody Asked For
-- Absolutely Nothing
+```text
+Is 13 thirteen? Yes.
+Odd. Approved.
+Work completed: 0. No changes were made.
+```
 
-## Research queue
+Try **14** to meet the opposition. Run `python3 useless.py browse` for a surprise or `python3 useless.py browse coffee` to search by name, category or description.
 
-50 documented candidates; full verification and final ranking pending. See the [research ledger](data/research.md) and [structured database](data/projects.json).
+The offline engine borrows ideas from [is-thirteen](https://github.com/jezen/is-thirteen), [cannot-even](https://github.com/blakek/cannot-even) and [nocode](https://github.com/kelseyhightower/nocode). All three routines are original. This demo cast is provisional while the [final ranking](data/audit.md) awaits evidence.
+
+## Use with an agent
+
+Start the local MCP server with `python3 useless.py mcp`. It waits for newline-delimited JSON-RPC on standard input. For clients using an `mcpServers` configuration, replace the example path with the absolute path to your checkout.
+
+```json
+{
+  "mcpServers": {
+    "awesome-useless": {
+      "command": "python3",
+      "args": ["/absolute/path/to/awesome-useless/useless.py", "mcp"]
+    }
+  }
+}
+```
+
+Ask **“Run the ceremony for 14, then find a project about coffee.”** The server implements the 2025-06-18 tools subset over stdio. It exposes `ceremony`, `is_thirteen`, `even_review`, `do_nothing` and `browse`. See the [agent skill](skills/awesome-useless/SKILL.md) for examples and the CLI fallback.
+
+## The collection
+
+[Absolutely Nothing](#absolutely-nothing) · [Useless Libraries](#useless-libraries) · [Command Line Tools](#command-line-tools) · [Overengineered Solutions](#overengineered-solutions) · [Programming Languages](#programming-languages) · [Useless Websites](#useless-websites) · [Games Nobody Asked For](#games-nobody-asked-for) · [Pointless APIs](#pointless-apis) · [Artificial Unintelligence](#artificial-unintelligence) · [Browser Extensions](#browser-extensions)
+
+These are research candidates. Some are archived, unlicensed or experimental. Follow the links to read about them. Inclusion is no recommendation to install anything.
+
+[Source snapshots](data/review.md) · [Research ledger](data/research.md) · [JSON dataset](data/projects.json)
 
 ### Absolutely Nothing
 
@@ -110,17 +137,8 @@ Curate 50 deliberately pointless, absurd or overengineered open-source projects.
 - [ericwbailey/millennials-to-snake-people](https://github.com/ericwbailey/millennials-to-snake-people) — Satirical substitutions for references to millennials.
 - [martenbjork/github-xp](https://github.com/martenbjork/github-xp) — Windows XP styling for GitHub; removed from Chrome Store.
 
-## Roadmap
+## Join the review
 
-- [ ] Verify and rank 50 projects.
-- [ ] Select the Useless Trinity.
-- [ ] Build Useless Engine.
-- [ ] Implement Useless MCP.
-- [ ] Develop Useless Skills.
-- [ ] Test, demonstrate and release.
+Pick one [source snapshot](data/review.md), trace a joke to the line that makes it work and [send the evidence](CONTRIBUTING.md). Or [suggest a project](https://github.com/RockLeeLegacy/awesome-useless/issues/new?template=suggest-project.md). A single link and a clear observation are enough for a first review.
 
-## Contributing
-
-Found something spectacularly useless? Read [CONTRIBUTING.md](CONTRIBUTING.md).
-
-No problems were solved in the making of this repository.
+Original collection and demo material are covered by [CC0](LICENSE). Upstream authors retain their own terms.
